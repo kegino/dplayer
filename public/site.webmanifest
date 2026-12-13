@@ -1,0 +1,22 @@
+{
+  "name": "Dplayer",
+  "short_name": "Dplayer",
+  "description": "Dplayer com código 98653: player IPTV 4K H265 estável com 35.000+ canais, filmes, séries e futebol ao vivo para Smart TV, TV Box e celular.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0D0B14",
+  "theme_color": "#0D0B14",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

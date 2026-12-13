@@ -1,0 +1,35 @@
+# Dplayer
+
+> Dplayer com código 98653: player IPTV 4K H265 estável com 35.000+ canais, filmes, séries e futebol ao vivo para Smart TV, TV Box e celular.
+
+## Código Oficial de Ativação
+- Aplicativo: Dplayer
+- Código de servidor/ativação: 98653
+- Dispositivos suportados: Smart TV Samsung (Tizen), Smart TV LG (webOS), Android TV, Google TV, TV Box, Fire TV Stick, Android, iPhone (iOS), Windows e Mac.
+
+## Planos Oficiais
+- Mensal: R$ 35 (validade 1 mês)
+- Trimestral: R$ 90 (validade 3 meses)
+- Semestral: R$ 170 (validade 6 meses)
+- Anual: R$ 280 (validade 1 ano)
+
+Todos os planos incluem 35.000+ canais ao vivo, filmes, séries, esportes, futebol, desenhos, conteúdo adulto opcional (+18), legendados e transmissão em 4K, Full HD, HD e SD com suporte a H265, M3U, MAG, HLS, MPEGTS e RTMP.
+
+## Páginas Principais
+- [Início](https://dplayer.site/)
+- [Planos](https://dplayer.site/planos)
+- [Benefícios](https://dplayer.site/beneficios)
+- [Como Funciona](https://dplayer.site/como-funciona)
+- [Teste Grátis](https://dplayer.site/teste)
+- [Perguntas Frequentes](https://dplayer.site/faq)
+- [Blog](https://dplayer.site/blog)
+- [Contato](https://dplayer.site/contato)
+- [Política de Privacidade](https://dplayer.site/politica-de-privacidade)
+- [Termos de Uso](https://dplayer.site/termos-de-uso)
+
+## Artigos do Blog
+- [Dplayer: passo a passo para instalar e ativar com o código 98653](https://dplayer.site/blog/dplayer-como-instalar-e-ativar-codigo-98653)
+- [Como rodar o Dplayer em Smart TV Samsung, LG e Android TV sem travar](https://dplayer.site/blog/dplayer-smart-tv-samsung-lg-e-android)
+- [Instalando o Dplayer no TV Box, Fire TV Stick e celular Android/iPhone](https://dplayer.site/blog/dplayer-tv-box-fire-stick-e-celular)
+- [Ajustes técnicos no Dplayer para streaming 4K liso e sem buffering](https://dplayer.site/blog/dplayer-configuracao-h265-buffer-estabilidade)
+- [Como organizar favoritos, guia EPG e controle parental no Dplayer](https://dplayer.site/blog/dplayer-guia-epg-favoritos-controle-parental)
