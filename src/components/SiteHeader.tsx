@@ -44,12 +44,12 @@ export function SiteHeader() {
         >
           <img
             src="/logo.webp"
-            alt="Logotipo hexagonal Dplayer"
+            alt="Logo Dplayer"
             title="Dplayer — Player IPTV 4K"
             width={36}
             height={36}
             decoding="async"
-            className="size-9 shrink-0"
+            className="size-9 shrink-0 transition-transform duration-200 hover:scale-105 drop-shadow-sm"
           />
           <span className="flex items-center gap-2">
             <span>Dplayer</span>

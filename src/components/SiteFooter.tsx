@@ -11,13 +11,13 @@ export function SiteFooter() {
           <div className="flex items-center gap-2.5 font-display text-xl font-bold text-[#F1F5F9]">
             <img
               src="/logo.webp"
-              alt="Logotipo hexagonal Dplayer"
+              alt="Logo Dplayer"
               title="Dplayer IPTV 4K"
               width={36}
               height={36}
               loading="lazy"
               decoding="async"
-              className="size-9"
+              className="size-9 transition-transform duration-200 hover:scale-105 drop-shadow-sm"
             />
             <span>Dplayer</span>
             <span className="rounded-sm border border-blue-500/35 bg-[#141B24] px-2 py-0.5 font-mono text-[11px] font-semibold text-[#60A5FA]">
