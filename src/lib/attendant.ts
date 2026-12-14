@@ -1,30 +1,34 @@
 import { useEffect, useState } from "react";
 
 export interface Attendant {
-  slug: "kegino" | "keyla" | "guilherme";
+  slug: "gabriel" | "keyla" | "guilherme";
   name: string;
   phone: string;
   displayPhone: string;
+  hasCheckout: boolean;
 }
 
 export const ATTENDANTS: readonly Attendant[] = [
   {
-    slug: "kegino",
-    name: "Kegino",
+    slug: "gabriel",
+    name: "Gabriel",
     phone: "5562982658713",
     displayPhone: "+55 62 98265-8713",
+    hasCheckout: true,
   },
   {
     slug: "keyla",
-    name: "Keyla",
+    name: "Keila",
     phone: "5511933821957",
     displayPhone: "+55 11 93382-1957",
+    hasCheckout: true,
   },
   {
     slug: "guilherme",
     name: "Guilherme",
     phone: "5562993454922",
     displayPhone: "+55 62 99345-4922",
+    hasCheckout: false,
   },
 ] as const;
 
@@ -35,13 +39,15 @@ export const CHECKOUT_DEFAULT_CODE = "PROMO35-M4Z8Q3";
 
 const STORAGE_KEY = "iptv_attendant_slug";
 const COOKIE_KEY = "iptv_attendant";
-const ATTENDANT_SLUGS = new Set<string>(ATTENDANTS.map((a) => a.slug));
+const ATTENDANT_SLUGS = new Set<string>(["gabriel", "keyla", "guilherme", "kegino", "keila"]);
 
 let cachedClientAttendant: Attendant | null = null;
 
 function findBySlug(slug: string | null | undefined): Attendant | null {
   if (!slug) return null;
-  const normalized = slug.trim().toLowerCase();
+  let normalized = slug.trim().toLowerCase();
+  if (normalized === "kegino") normalized = "gabriel";
+  if (normalized === "keila") normalized = "keyla";
   return ATTENDANTS.find((a) => a.slug === normalized) ?? null;
 }
 
@@ -76,7 +82,7 @@ function drawUniformIndex(length: number): number {
 
 /**
  * Resolve o atendente fixo do visitante no navegador:
- * 1) Override de teste via ?atendente=kegino|keyla|guilherme
+ * 1) Override de teste via ?atendente=gabriel|keyla|guilherme
  * 2) Persistencia previa em localStorage ou cookie (30 dias)
  * 3) Sorteio uniforme entre os 3 atendentes na primeira visita
  */
@@ -131,7 +137,12 @@ export function buildAttendantCheckoutUrl(
   attendant: Attendant,
   siteSlug: string = SITE_CHECKOUT_SLUG,
   codigo: string = CHECKOUT_DEFAULT_CODE,
+  fallbackLabel?: string,
 ): string {
+  if (!attendant.hasCheckout) {
+    const label = fallbackLabel || siteSlug;
+    return `https://api.whatsapp.com/send?phone=${attendant.phone}&text=${encodeURIComponent(`Olá, gostaria de assinar o ${label}`)}`;
+  }
   const params = new URLSearchParams();
   if (codigo) params.set("codigo", codigo);
   params.set("ref", attendant.slug);
@@ -141,12 +152,14 @@ export function buildAttendantCheckoutUrl(
 
 /**
  * Reescreve qualquer URL de WhatsApp ou /assinar para apontar para o
- * atendente sorteado, preservando mensagem contextual, codigo e parametro site.
+ * atendente sorteado. Quando o atendente nao possui checkout proprio
+ * (ex: Guilherme), links de /assinar vao direto para o WhatsApp dele.
  */
 export function rewriteAttendantUrl(
   rawHref: string,
   attendant: Attendant,
   fallbackSiteSlug: string = SITE_CHECKOUT_SLUG,
+  fallbackLabel?: string,
 ): string {
   if (!rawHref) return rawHref;
   try {
@@ -169,6 +182,11 @@ export function rewriteAttendantUrl(
       const siteToKeep =
         existingSite ||
         (existingRef && !ATTENDANT_SLUGS.has(existingRef.toLowerCase()) ? existingRef : fallbackSiteSlug);
+
+      if (!attendant.hasCheckout) {
+        const label = fallbackLabel || siteToKeep || "plano IPTV";
+        return `https://api.whatsapp.com/send?phone=${attendant.phone}&text=${encodeURIComponent(`Olá, gostaria de assinar o ${label}`)}`;
+      }
 
       if (!parsed.searchParams.get("codigo")) {
         parsed.searchParams.set("codigo", CHECKOUT_DEFAULT_CODE);

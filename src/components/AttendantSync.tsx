@@ -12,10 +12,15 @@ interface Props {
 /**
  * Sincroniza automaticamente todos os links de WhatsApp e Checkout (/assinar)
  * da pagina com o atendente sorteado para o visitante (sticky via localStorage + cookie).
+ * Para atendentes sem checkout automatico (Guilherme), links de /assinar vao direto para o WhatsApp.
  */
 export function AttendantSync({ siteSlug = SITE_CHECKOUT_SLUG }: Props) {
   useEffect(() => {
     const attendant = resolveClientAttendant();
+    const brandHint =
+      document.title?.split("—")[0]?.trim() ||
+      document.title?.split("|")[0]?.trim() ||
+      siteSlug;
 
     const syncAnchor = (anchor: HTMLAnchorElement) => {
       const href = anchor.getAttribute("href");
@@ -27,7 +32,7 @@ export function AttendantSync({ siteSlug = SITE_CHECKOUT_SLUG }: Props) {
       ) {
         return;
       }
-      const next = rewriteAttendantUrl(href, attendant, siteSlug);
+      const next = rewriteAttendantUrl(href, attendant, siteSlug, brandHint);
       if (next !== href) {
         anchor.setAttribute("href", next);
       }
