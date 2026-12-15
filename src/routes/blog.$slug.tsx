@@ -112,7 +112,7 @@ function PostPage() {
       <header className="container-page">
         <div className="mx-auto max-w-3xl">
           <div className="flex items-center gap-2.5 font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#60A5FA]">
-            <span className="h-3 w-1 bg-[#3B82F6]" aria-hidden="true" />
+            <span className="h-3 w-1 bg-[#1D4ED8]" aria-hidden="true" />
             <span>{post.category}</span>
           </div>
           <h1 className="mt-3 font-display text-3xl font-bold leading-tight text-[#F1F5F9] sm:text-5xl">
@@ -157,7 +157,7 @@ function PostPage() {
 
         {/* Conversion Banner */}
         <div className="mx-auto mt-14 max-w-3xl rounded-md border border-[#3B82F6]/55 bg-[#0F1724] p-7 sm:p-9 relative overflow-hidden">
-          <div className="absolute inset-y-0 left-0 w-1.5 bg-[#3B82F6]" aria-hidden="true" />
+          <div className="absolute inset-y-0 left-0 w-1.5 bg-[#1D4ED8]" aria-hidden="true" />
           <div className="relative">
             <span className="font-mono text-xs font-bold uppercase tracking-widest text-[#60A5FA]">
               CÓDIGO {DPLAYER_CODE} • ATIVAÇÃO EM &lt; 5 MINUTOS

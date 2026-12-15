@@ -197,7 +197,7 @@ function Index() {
                   <span className="font-mono text-xs font-bold tracking-widest text-[#60A5FA]">
                     {index}
                   </span>
-                  <div className="grid size-9 place-items-center rounded-sm border border-blue-500/25 bg-[#0B0F14] text-[#3B82F6] transition-colors group-hover:bg-[#3B82F6] group-hover:text-slate-50">
+                  <div className="grid size-9 place-items-center rounded-sm border border-blue-500/25 bg-[#0B0F14] text-[#3B82F6] transition-colors group-hover:bg-[#1D4ED8] group-hover:text-slate-50">
                     <Icon className="size-4" aria-hidden="true" />
                   </div>
                 </div>
@@ -261,7 +261,7 @@ function Index() {
                 <div>
                   <div className="flex items-center justify-between border-b border-slate-800 pb-4">
                     <span className="inline-flex items-center gap-2 font-mono text-sm font-bold text-[#60A5FA]">
-                      <span className="rounded-sm bg-[#3B82F6]/15 px-2 py-0.5 border border-blue-500/35">
+                      <span className="rounded-sm bg-[#1D4ED8]/15 px-2 py-0.5 border border-blue-500/35">
                         ETAPA {item.step}
                       </span>
                     </span>

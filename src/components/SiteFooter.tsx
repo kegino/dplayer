@@ -104,7 +104,7 @@ export function SiteFooter() {
       <div className="border-t border-slate-800/80">
         <div className="container-page flex flex-col items-center justify-between gap-2 py-5 text-xs text-[#94A3B8] sm:flex-row">
           <span>© {year} Dplayer. Todos os direitos reservados.</span>
-          <span className="font-mono text-[11px] text-slate-500">
+          <span className="font-mono text-[11px] text-slate-400">
             H265 • M3U • MAG • HLS • MPEGTS • RTMP
           </span>
         </div>

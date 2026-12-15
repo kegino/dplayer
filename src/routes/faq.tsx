@@ -52,7 +52,7 @@ function FaqPage() {
       <section className="container-page pb-20">
         <div className="max-w-3xl">
           <div className="flex items-center gap-2.5 font-mono text-xs font-semibold uppercase tracking-[0.18em] text-[#60A5FA]">
-            <span className="h-3 w-1 bg-[#3B82F6]" aria-hidden="true" />
+            <span className="h-3 w-1 bg-[#1D4ED8]" aria-hidden="true" />
             <span>CENTRAL DE AJUDA // DPLAYER</span>
           </div>
           <h1 className="mt-3 font-display text-4xl font-bold tracking-tight text-[#F1F5F9] sm:text-5xl">

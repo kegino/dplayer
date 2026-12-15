@@ -92,7 +92,7 @@ export function Hero() {
             >
               <div className="flex items-center justify-between border-b border-blue-500/20 bg-[#0F151D] px-5 py-3.5">
                 <div className="flex items-center gap-2">
-                  <span className="h-3.5 w-1 bg-[#3B82F6]" aria-hidden="true" />
+                  <span className="h-3.5 w-1 bg-[#1D4ED8]" aria-hidden="true" />
                   <span className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-[#F1F5F9]">
                     TELEMETRIA // DPLAYER
                   </span>

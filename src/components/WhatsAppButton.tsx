@@ -18,7 +18,7 @@ const base =
 
 const variants = {
   primary:
-    "bg-[#3B82F6] text-slate-50 border-[#60A5FA]/40 hover:bg-[#2563EB] hover:shadow-glow",
+    "bg-[#1D4ED8] text-slate-50 border-[#60A5FA]/40 hover:bg-[#1E40AF] hover:shadow-glow",
   secondary:
     "bg-[#141B24] text-[#F1F5F9] border-blue-500/30 hover:border-[#60A5FA]/60 hover:bg-[#1A2431]",
   whatsapp:

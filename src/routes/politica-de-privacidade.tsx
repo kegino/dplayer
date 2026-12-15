@@ -47,7 +47,7 @@ function PrivacidadePage() {
             <h1 className="mt-2 font-display text-3xl font-bold text-[#F1F5F9] sm:text-4xl">
               Política de Privacidade — Dplayer
             </h1>
-            <p className="mt-2 font-mono text-xs text-slate-500">Última atualização: março de 2026</p>
+            <p className="mt-2 font-mono text-xs text-slate-400">Última atualização: março de 2026</p>
           </header>
 
           <section className="space-y-3 rounded-md border border-blue-500/20 bg-[#141B24] p-6">

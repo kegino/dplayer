@@ -21,7 +21,7 @@ export function SectionHeading({
               : "flex items-center gap-2.5 font-mono text-xs font-semibold uppercase tracking-[0.18em] text-[#60A5FA]"
           }
         >
-          <span className="h-3 w-1 bg-[#3B82F6]" aria-hidden="true" />
+          <span className="h-3 w-1 bg-[#1D4ED8]" aria-hidden="true" />
           <span>{eyebrow}</span>
         </div>
       )}

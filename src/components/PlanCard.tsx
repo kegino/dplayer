@@ -90,7 +90,7 @@ export function PlanCard({ plan }: { plan: Plan }) {
               {plan.name}
             </h3>
             {plan.badge && (
-              <span className="inline-flex items-center gap-1 rounded-sm bg-[#3B82F6] px-2 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-slate-50">
+              <span className="inline-flex items-center gap-1 rounded-sm bg-[#1D4ED8] px-2 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-slate-50">
                 <Zap className="size-3 fill-current" aria-hidden="true" /> {plan.badge}
               </span>
             )}
