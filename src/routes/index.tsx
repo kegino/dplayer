@@ -8,8 +8,8 @@ import {
   Headphones,
   ArrowRight,
   Terminal,
-  ChevronRight,
-} from "lucide-react";
+  ChevronRight
+        } from "lucide-react";
 import { canonicalUrl, pageMeta, SITE_URL } from "@/lib/seo";
 import { Hero } from "@/components/Hero";
 import { SectionHeading } from "@/components/SectionHeading";
@@ -30,56 +30,56 @@ const FEATURE_MATRIX = [
     index: "01",
     icon: Cpu,
     title: "Engine H265 Sem Travamentos",
-    desc: "Decodificação HEVC/H265 com CDN brasileira dedicada para entregar 4K e Full HD contínuo mesmo em jogos de pico.",
-  },
+    desc: "Decodificação HEVC/H265 com CDN brasileira dedicada para entregar 4K e Full HD contínuo mesmo em jogos de pico."
+        },
   {
     index: "02",
     icon: Tv,
     title: "35.000+ Canais ao Vivo",
-    desc: "Grade nacional e internacional com guia EPG atualizado, troca rápida de canais e múltiplas faixas de qualidade (4K, FHD, HD, SD).",
-  },
+    desc: "Grade nacional e internacional com guia EPG atualizado, troca rápida de canais e múltiplas faixas de qualidade (4K, FHD, HD, SD)."
+        },
   {
     index: "03",
     icon: Film,
     title: "Biblioteca VOD Completa",
-    desc: "Filmes em lançamento, séries completas, novelas e animes com áudio dublado ou legendado renovados semanalmente.",
-  },
+    desc: "Filmes em lançamento, séries completas, novelas e animes com áudio dublado ou legendado renovados semanalmente."
+        },
   {
     index: "04",
     icon: Trophy,
     title: "Futebol e Esportes em 60fps",
-    desc: "Brasileirão, Libertadores, Champions League, UFC, F1, NBA e canais pay-per-view reunidos em um só reprodutor.",
-  },
+    desc: "Brasileirão, Libertadores, Champions League, UFC, F1, NBA e canais pay-per-view reunidos em um só reprodutor."
+        },
   {
     index: "05",
     icon: ShieldCheck,
     title: "Compatibilidade Total + PIN",
-    desc: "Suporte nativo para M3U, MAG, HLS, MPEGTS e RTMP, além de controle parental por senha na categoria adulto (+18).",
-  },
+    desc: "Suporte nativo para M3U, MAG, HLS, MPEGTS e RTMP, além de controle parental por senha na categoria adulto (+18)."
+        },
   {
     index: "06",
     icon: Headphones,
     title: "Ativação Guiada #98653",
-    desc: "Suporte humano todos os dias no WhatsApp acompanhando download via código 98653, ajustes de buffer e renovação.",
-  },
+    desc: "Suporte humano todos os dias no WhatsApp acompanhando download via código 98653, ajustes de buffer e renovação."
+        },
 ];
 
 const ONBOARDING_STEPS = [
   {
     step: "01",
     title: "Baixe o Dplayer",
-    desc: "Instale no seu TV Box, Fire TV Stick, Smart TV Samsung/LG, Android TV ou smartphone em poucos cliques.",
-  },
+    desc: "Instale no seu TV Box, Fire TV Stick, Smart TV Samsung/LG, Android TV ou smartphone em poucos cliques."
+        },
   {
     step: "02",
     title: `Use o código ${DPLAYER_CODE} e receba seu acesso no WhatsApp`,
-    desc: "Informe o código 98653 no Downloader ou chame nossa equipe no WhatsApp para liberação imediata do seu login.",
-  },
+    desc: "Informe o código 98653 no Downloader ou chame nossa equipe no WhatsApp para liberação imediata do seu login."
+        },
   {
     step: "03",
     title: "Reprodução instantânea em 4K",
-    desc: "Carregue sua grade com 35.000+ canais, filmes, séries e guia EPG com ativação concluída em menos de 5 minutos.",
-  },
+    desc: "Carregue sua grade com 35.000+ canais, filmes, séries e guia EPG com ativação concluída em menos de 5 minutos."
+        },
 ];
 
 export const Route = createFileRoute("/")({
@@ -88,8 +88,8 @@ export const Route = createFileRoute("/")({
       title: TITLE,
       description: DESCRIPTION,
       path: "/",
-      image: "/og-image.webp",
-    }),
+      image: "/og-image.webp"
+        }),
     links: [
       { rel: "canonical", href: canonicalUrl("/") },
       { rel: "preload", as: "image", href: heroBg, fetchpriority: "high" } as any,
@@ -105,17 +105,11 @@ export const Route = createFileRoute("/")({
           brand: { "@type": "Brand", name: "Dplayer" },
           description: DESCRIPTION,
           image: `${SITE_URL}/og-image.webp`,
-          aggregateRating: {
-            "@type": "AggregateRating",
-            ratingValue: "4.9",
-            bestRating: "5",
-            reviewCount: "7130",
-          },
           offers: {
             "@type": "AggregateOffer",
             priceCurrency: "BRL",
             lowPrice: "35",
-            highPrice: "280",
+            highPrice: "300",
             offerCount: PLANS.length,
             url: `${SITE_URL}/planos`,
             availability: "https://schema.org/InStock",
@@ -125,11 +119,11 @@ export const Route = createFileRoute("/")({
               price: p.price.replace(/[^\d]/g, ""),
               priceCurrency: "BRL",
               url: `${SITE_URL}/planos`,
-              availability: "https://schema.org/InStock",
-            })),
-          },
-        }),
-      },
+              availability: "https://schema.org/InStock"
+        }))
+        }
+        })
+        },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -138,10 +132,10 @@ export const Route = createFileRoute("/")({
           mainEntity: HOME_FAQ.map((f) => ({
             "@type": "Question",
             name: f.q,
-            acceptedAnswer: { "@type": "Answer", text: f.a },
-          })),
-        }),
-      },
+            acceptedAnswer: { "@type": "Answer", text: f.a }
+        }))
+        })
+        },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -152,14 +146,14 @@ export const Route = createFileRoute("/")({
             "@type": "ListItem",
             position: i + 1,
             url: `${SITE_URL}/blog/${p.slug}`,
-            name: p.title,
-          })),
+            name: p.title
+        }))
+        })
+        },
+    ]
         }),
-      },
-    ],
-  }),
-  component: Index,
-});
+  component: Index
+        });
 
 function Index() {
   return (

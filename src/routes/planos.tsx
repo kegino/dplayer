@@ -7,7 +7,7 @@ import { PlanCard, PLANS } from "@/components/PlanCard";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { DPLAYER_CODE } from "@/lib/whatsapp";
 
-const TITLE = "Planos Dplayer — Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280";
+const TITLE = "Planos Dplayer — Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300";
 const DESCRIPTION =
   "Confira todos os planos Dplayer IPTV 4K com mais de 35.000 canais, filmes, séries, futebol e engine H265. Ativação pelo código 98653 em menos de 5 minutos.";
 
@@ -15,18 +15,18 @@ const GUARANTEES = [
   {
     icon: Zap,
     title: "Mesma grade em todos os ciclos",
-    desc: "Do plano Mensal ao Anual, você recebe 35.000+ canais, biblioteca VOD 4K, EPG completo e servidores H265.",
-  },
+    desc: "Do plano Mensal ao Anual, você recebe 35.000+ canais, biblioteca VOD 4K, EPG completo e servidores H265."
+        },
   {
     icon: Clock,
     title: "Liberação em menos de 5 minutos",
-    desc: "Checkout imediato via Pix, cartão ou boleto com ativação assistida pelo WhatsApp e código 98653.",
-  },
+    desc: "Checkout imediato via Pix, cartão ou boleto com ativação assistida pelo WhatsApp e código 98653."
+        },
   {
     icon: ShieldCheck,
     title: "Sem fidelidade ou cobrança oculta",
-    desc: "Você renova quando quiser mantendo seus canais favoritos, categorias ocultas e senha de controle parental.",
-  },
+    desc: "Você renova quando quiser mantendo seus canais favoritos, categorias ocultas e senha de controle parental."
+        },
 ];
 
 export const Route = createFileRoute("/planos")({
@@ -41,9 +41,9 @@ export const Route = createFileRoute("/planos")({
           itemListElement: [
             { "@type": "ListItem", position: 1, name: "Início", item: `${SITE_URL}/` },
             { "@type": "ListItem", position: 2, name: "Planos", item: `${SITE_URL}/planos` },
-          ],
-        }),
-      },
+          ]
+        })
+        },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -53,17 +53,11 @@ export const Route = createFileRoute("/planos")({
           brand: { "@type": "Brand", name: "Dplayer" },
           description: DESCRIPTION,
           image: `${SITE_URL}/og-image.webp`,
-          aggregateRating: {
-            "@type": "AggregateRating",
-            ratingValue: "4.9",
-            bestRating: "5",
-            reviewCount: "7130",
-          },
           offers: {
             "@type": "AggregateOffer",
             priceCurrency: "BRL",
             lowPrice: "35",
-            highPrice: "280",
+            highPrice: "300",
             offerCount: PLANS.length,
             availability: "https://schema.org/InStock",
             offers: PLANS.map((p) => ({
@@ -72,15 +66,15 @@ export const Route = createFileRoute("/planos")({
               price: p.price.replace(/[^\d]/g, ""),
               priceCurrency: "BRL",
               url: `${SITE_URL}/planos`,
-              availability: "https://schema.org/InStock",
-            })),
-          },
+              availability: "https://schema.org/InStock"
+        }))
+        }
+        })
+        },
+    ]
         }),
-      },
-    ],
-  }),
-  component: PlanosPage,
-});
+  component: PlanosPage
+        });
 
 function PlanosPage() {
   return (
@@ -99,7 +93,7 @@ function PlanosPage() {
             Planos Dplayer IPTV <span className="gradient-text">transparentes e completos</span>
           </h1>
           <p className="mt-4 text-base leading-relaxed text-[#94A3B8] sm:text-lg">
-            Compare os ciclos Mensal (R$35), Trimestral (R$90), Semestral (R$170) e Anual (R$280).
+            Compare os ciclos Mensal (R$35), Trimestral (R$100), Semestral (R$170) e Anual (R$300).
             Todos incluem catálogo completo de 35.000+ canais, filmes, séries em 4K/Full HD/H265 e
             ativação rápida com o código <strong className="font-mono text-[#F1F5F9]">{DPLAYER_CODE}</strong>.
           </p>

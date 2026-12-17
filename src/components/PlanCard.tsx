@@ -39,7 +39,7 @@ export const PLANS: Plan[] = [
   {
     id: "trimestral",
     name: "Trimestral",
-    price: "R$90",
+    price: "R$100",
     monthlyEquivalent: "R$30,00 / mês",
     period: "3 meses de acesso completo",
     keyword: "Plano Trimestral Dplayer",
@@ -55,8 +55,8 @@ export const PLANS: Plan[] = [
   {
     id: "anual",
     name: "Anual",
-    price: "R$280",
-    monthlyEquivalent: "R$23,33 / mês",
+    price: "R$300",
+    monthlyEquivalent: "R$25,00 / mês",
     period: "12 meses de acesso completo",
     keyword: "Plano Anual Dplayer",
     featured: true,

@@ -140,7 +140,7 @@ function TestePage() {
                     Aprovou? Planos a partir de R$35
                   </h2>
                   <p className="mt-1 text-xs text-[#94A3B8]">
-                    Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280 com liberação imediata.
+                    Mensal R$35, Trimestral R$100, Semestral R$170 ou Anual R$300 com liberação imediata.
                   </p>
                 </div>
               </div>

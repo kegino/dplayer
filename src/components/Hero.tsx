@@ -39,7 +39,6 @@ export function Hero() {
           {/* Left 7 cols: Industrial Spec Hero Copy */}
           <div className="lg:col-span-7 text-left">
             <div className="inline-flex items-center gap-2.5 rounded-sm border border-blue-500/35 bg-[#141B24]/90 px-3.5 py-1.5 font-mono text-xs font-medium tracking-wide text-[#60A5FA]">
-              <span className="size-2 rounded-full bg-[#22C55E] animate-pulse" aria-hidden="true" />
               <span>Dplayer • Código {DPLAYER_CODE} • Engine H265 4K</span>
             </div>
 
@@ -72,15 +71,9 @@ export function Hero() {
             </div>
 
             <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-slate-800/90 pt-6">
-              <div className="flex items-center gap-1.5" aria-label="Avaliação 4,9 de 5 estrelas">
-                {Array.from({ length: 5 }).map((_, i) => (
-                  <Star key={i} className="size-4 fill-[#60A5FA] text-[#60A5FA]" aria-hidden="true" />
-                ))}
-                <span className="ml-1 font-mono text-sm font-bold text-[#F1F5F9]">4,9/5</span>
-              </div>
+              
               <p className="text-sm text-[#94A3B8]">
-                Mais de <strong className="text-[#F1F5F9]">7.100 usuários ativos</strong> no Dplayer
-              </p>
+                2 telas simultâneas inclusas e teste grátis de 4 horas sem cartão</p>
             </div>
           </div>
 
@@ -92,13 +85,11 @@ export function Hero() {
             >
               <div className="flex items-center justify-between border-b border-blue-500/20 bg-[#0F151D] px-5 py-3.5">
                 <div className="flex items-center gap-2">
-                  <span className="h-3.5 w-1 bg-[#1D4ED8]" aria-hidden="true" />
                   <span className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-[#F1F5F9]">
                     TELEMETRIA // DPLAYER
                   </span>
                 </div>
                 <span className="inline-flex items-center gap-1.5 rounded-sm bg-[#22C55E]/15 px-2 py-0.5 font-mono text-[11px] font-semibold text-[#4ADE80]">
-                  <span className="size-1.5 rounded-full bg-[#22C55E]" aria-hidden="true" />
                   ONLINE
                 </span>
               </div>

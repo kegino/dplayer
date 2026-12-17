@@ -20,7 +20,7 @@ const STEPS = [
     num: "02",
     icon: MessageSquare,
     title: "Receba suas credenciais pelo WhatsApp",
-    desc: "Solicite um teste grátis ou escolha seu plano (Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280). Enviamos login, lista M3U e instruções prontas em menos de 5 minutos.",
+    desc: "Solicite um teste grátis ou escolha seu plano (Mensal R$35, Trimestral R$100, Semestral R$170 ou Anual R$300). Enviamos login, lista M3U e instruções prontas em menos de 5 minutos.",
   },
   {
     num: "03",

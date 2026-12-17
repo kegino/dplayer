@@ -22,7 +22,7 @@ export const HOME_FAQ: FaqItem[] = [
   },
   {
     q: "Quantos canais, filmes e séries vêm liberados nos planos?",
-    a: "Todos os planos (Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280) entregam o catálogo completo: mais de 35.000 canais ao vivo, filmes recém-saídos do cinema, séries completas dubladas e legendadas, futebol, esportes, infantil e categoria adulto (+18) protegida por PIN.",
+    a: "Todos os planos (Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300) entregam o catálogo completo: mais de 35.000 canais ao vivo, filmes recém-saídos do cinema, séries completas dubladas e legendadas, futebol, esportes, infantil e categoria adulto (+18) protegida por PIN.",
   },
   {
     q: "Preciso de internet muito rápida para assistir em 4K no Dplayer?",
@@ -34,7 +34,7 @@ export const ALL_FAQ: FaqItem[] = [
   ...HOME_FAQ,
   {
     q: "Qual a diferença entre os planos Mensal, Trimestral, Semestral e Anual?",
-    a: "A grade de programação, os servidores H265, o suporte humano no WhatsApp e todos os recursos do Dplayer são exatamente idênticos em todos os planos. A diferença está apenas no ciclo de renovação e no desconto progressivo — no plano Anual (R$280), o custo mensal cai para cerca de R$23,33.",
+    a: "A grade de programação, os servidores H265, o suporte humano no WhatsApp e todos os recursos do Dplayer são exatamente idênticos em todos os planos. A diferença está apenas no ciclo de renovação e no desconto progressivo — no plano Anual (R$300), o custo mensal cai para cerca de R$25,00.",
   },
   {
     q: "Como faço para pagar e quanto tempo demora a liberação?",

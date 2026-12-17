@@ -26,7 +26,7 @@ export const POSTS: Post[] = [
     title: "Dplayer: passo a passo para instalar e ativar com o código 98653",
     description:
       "Aprenda como baixar, configurar e ativar o Dplayer usando o código 98653 em menos de 5 minutos com liberação guiada no WhatsApp.",
-    date: "2026-03-18",
+    date: "2026-12-01",
     author: "Equipe Técnica Dplayer",
     category: "Tutoriais",
     readTime: "6 min",
@@ -37,7 +37,7 @@ export const POSTS: Post[] = [
       "Configurar um reprodutor IPTV moderno não precisa envolver menus confusos nem digitação manual de endereços quilométricos no controle remoto. O Dplayer foi projetado com arquitetura leve e fluxo de ativação direta usando o código 98653, encurtando o caminho entre o download do aplicativo e a primeira reprodução em 4K na sua tela.",
       "No primeiro passo, verifique o sistema do seu equipamento. Em TV Box Android, Android TV, Google TV e Amazon Fire TV Stick, basta abrir o aplicativo Downloader (disponível gratuitamente na loja oficial), digitar o código 98653 na barra de busca e confirmar o download. O instalador oficial é baixado em segundos, sem anúncios invasivos ou arquivos duplicados.",
       "Em Smart TVs Samsung (Tizen) e LG (webOS), o acesso pode ser feito diretamente pela loja nativa de aplicativos da TV ou por meio de pareamento rápido assistido pela nossa equipe no WhatsApp. Se o modelo da sua TV for mais antigo, nosso suporte informa imediatamente o app homologado compatível com sua lista M3U e Xtream Codes sem perda de desempenho.",
-      "Com o Dplayer aberto na tela inicial, você verá os campos de identificação do dispositivo ou de entrada de credenciais. Nesse momento, acione nosso atendimento no WhatsApp para solicitar seu teste grátis ou confirmar a assinatura escolhida (Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280). A ativação da lista com mais de 35.000 canais, filmes e séries leva menos de 5 minutos.",
+      "Com o Dplayer aberto na tela inicial, você verá os campos de identificação do dispositivo ou de entrada de credenciais. Nesse momento, acione nosso atendimento no WhatsApp para solicitar seu teste grátis ou confirmar a assinatura escolhida (Mensal R$35, Trimestral R$100, Semestral R$170 ou Anual R$300). A ativação da lista com mais de 35.000 canais, filmes e séries leva menos de 5 minutos.",
       "Assim que o login ou o vínculo de lista é concluído, o Dplayer sincroniza automaticamente o catálogo ao vivo, a biblioteca VOD (filmes e séries em lançamento) e o guia eletrônico de programação (EPG). Recomendamos aguardar cerca de 20 segundos na primeira sincronização para que todas as capas e categorias sejam indexadas na memória local.",
       "Por fim, valide um canal em 4K ou Full HD H265 e confira a fluidez da troca de canais. Caso queira ajustar legendas, idioma de áudio padrão ou ativar o PIN do controle parental, nossa equipe técnica permanece disponível diariamente pelo WhatsApp para otimizar cada detalhe do seu aparelho.",
     ],
@@ -61,7 +61,7 @@ export const POSTS: Post[] = [
     title: "Como rodar o Dplayer em Smart TV Samsung, LG e Android TV sem travar",
     description:
       "Guia técnico definitivo para instalar e otimizar o Dplayer nas Smart TVs Samsung Tizen, LG webOS e Android TV com máxima fluidez em 4K.",
-    date: "2026-03-11",
+    date: "2026-12-05",
     author: "Equipe Técnica Dplayer",
     category: "Smart TV",
     readTime: "7 min",
@@ -96,7 +96,7 @@ export const POSTS: Post[] = [
     title: "Instalando o Dplayer no TV Box, Fire TV Stick e celular Android/iPhone",
     description:
       "Veja como levar o Dplayer com código 98653 para TV Box Android, Amazon Fire TV Stick, smartphones Android e iOS em poucos minutos.",
-    date: "2026-03-04",
+    date: "2026-12-09",
     author: "Equipe Técnica Dplayer",
     category: "Dispositivos",
     readTime: "6 min",
@@ -131,7 +131,7 @@ export const POSTS: Post[] = [
     title: "Ajustes técnicos no Dplayer para streaming 4K liso e sem buffering",
     description:
       "Descubra como configurar codec H265, decodificação por hardware, buffer inteligente e DNS para eliminar travamentos no Dplayer.",
-    date: "2026-02-24",
+    date: "2026-12-13",
     author: "Equipe Técnica Dplayer",
     category: "Performance",
     readTime: "7 min",
@@ -166,7 +166,7 @@ export const POSTS: Post[] = [
     title: "Como organizar favoritos, guia EPG e controle parental no Dplayer",
     description:
       "Domine os recursos avançados do Dplayer: crie listas de favoritos sob medida, sincronize o EPG completo e proteja categorias com PIN.",
-    date: "2026-02-15",
+    date: "2026-12-16",
     author: "Equipe Técnica Dplayer",
     category: "Recursos",
     readTime: "5 min",
